@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 196" width="960" height="196" role="img" aria-label="Fasih Ahmed — Web security and reverse engineering">
+<defs><pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#593038"/></pattern></defs>
+<rect width="960" height="196" rx="12" fill="#0a0b0e"/>
+<rect x="630" y="12" width="316" height="172" fill="url(#grid)"/>
+<path d="M44 39h45" stroke="#ff303c" stroke-width="5"/>
+<text x="43" y="107" fill="#fafafa" font-family="Arial,Helvetica,sans-serif" font-size="61" font-weight="700" letter-spacing="-2">Fasih Ahmed<tspan fill="#ff303c">.</tspan></text>
+<text x="46" y="151" font-family="monospace" font-size="19" letter-spacing="2" fill="#ff626b">WEB SECURITY / REVERSE ENGINEERING</text>
+<g transform="translate(744 30) scale(8)" fill="#ff303c">
+<path d="M4 0h8v1h2v1h1v1h1v5h-1v2h-1v2h-3v3h-1v-3H9v5H8v-5H7v5H6v-5H5v3H4v-3H2v-2H1V8H0V3h1V2h1V1h2z"/>
+<path fill="#0a0b0e" d="M1 5h2v1h2v1h1v1h1v1H4V8H3V7H2V6H1zM15 5h-2v1h-2v1h-1v1H9v1h3V8h1V7h1V6h1zM7 10h2v2H7z"/>
+</g></svg>
