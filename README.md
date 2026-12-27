@@ -1,4 +1,4 @@
-![fasih-420 / Puni$her — Cybersecurity](./fasih-420.svg)
+![fasih-420 / Puni$her — Cybersecurity](./original-skull.svg)
 
 <p align="center">
   <strong>Co-founder of A2Shell</strong><br>
